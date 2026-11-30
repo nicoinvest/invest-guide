@@ -17,6 +17,7 @@ iFAST 奕丰环球银行，是一家英国数字银行，支持大陆用户使�
 - **要花多久**：在线填表加视频验证大约半小时，审核我等了 3 个工作日左右。
 - **怎么激活**：首笔入金必须来自本人名下的账户，金额不限。可以从内地银行跨境汇款，也可以从 Wise 英镑账户转入。
 - **资金安全**：持有英国银行牌照，受英国审慎监管局（PRA）和金融行为监管局（FCA）监管；存款受 FSCS 保护，每人最高 12 万英镑。
+- **开户福利与推荐码**：通过我的[iFAST 专属推荐链接](https://www.ifastgb.com/tellafriend/tianyul9111?campaignId=34&campaignSource=MGM_CAMPAIGN)注册，或在申请过程中输入推荐码 **QV1C2TT5A5**，开户并存入 **£1,000** 即可获得 **£50** 奖励（须遵守相关条款和条件）。
 - **常见用途**：入金嘉信等美股券商、合规交易所的 USDT 出金、给 Wise 入金。
 
 ## 一、iFAST 银行背景介绍
@@ -41,7 +42,11 @@ iFAST 银行背后的公司是奕丰集团，一家新加坡上市公司，2000 
 
 ## 二、iFAST 银行开户流程
 
-打开 iFAST 银行官网 https://www.ifastgb.com/en/home 
+通过我的[iFAST 专属开户链接](https://www.ifastgb.com/tellafriend/tianyul9111?campaignId=34&campaignSource=MGM_CAMPAIGN)打开 iFAST 银行官网注册（或在申请过程中手动输入推荐码 **QV1C2TT5A5**），存入 **£1,000** 即可获得 **£50** 奖励（须遵守相关条款和条件）。
+
+**还没开 iFAST？直接点下方专属福利卡直达开户，申请时填推荐码 QV1C2TT5A5：**
+
+> 🎁 [iFAST 奕丰环球银行：开户 iFAST 奕丰环球银行，存入 £1,000 领 £50 奖励](https://www.ifastgb.com/tellafriend/tianyul9111?campaignId=34&campaignSource=MGM_CAMPAIGN)（邀请码：QV1C2TT5A5）
 
 点击右上角语言按钮，切换为简体中文。
 

@@ -16,6 +16,7 @@ AI 大模型、各类 Agent 实操、常见 AI 提效技巧分享，包括 ChatG
 | 08 | [Macbook 新手必备八大软件清单](<./08-Macbook 新手必备八大软件清单.md>) |
 | 09 | [大陆苹果手机如何订阅 ChatGPT Plus + Codex？无需海外信用卡、无需中介代充](<./09-大陆苹果手机如何订阅 ChatGPT Plus + Codex？无需海外信用卡、无需中介代充.md>) |
 | 10 | [Codex AI 剪辑教程：从音频、分镜到 MP4 动画（附完整提示词）](<./10-Codex AI 剪辑教程：从音频、分镜到 MP4 动画（附完整提示词）.md>) |
+| 11 | [2026 大陆用户怎么订阅 Google Gemini？无门槛从 0 到 1 开通 Pro / Ultra（附美国免税州省税教程）](<./11-2026 大陆用户怎么订阅 Google Gemini？无门槛从 0 到 1 开通 Pro - Ultra（附美国免税州省税教程）.md>) |
 
 以上教程同步收录于投资导航网站，可[在线阅读](https://invest-nav.com/tutorials/ai-tutorials/text/)。
 

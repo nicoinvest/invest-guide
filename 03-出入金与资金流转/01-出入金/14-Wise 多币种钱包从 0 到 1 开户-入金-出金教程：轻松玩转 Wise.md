@@ -301,7 +301,9 @@ Wise 在 2011 年成立于伦敦，原来的名字叫 TransferWise，2021 年改
 
 支持大陆用户在线上使用身份证开户，比 N26 门槛还要低一些。iFAST 也支持国内银行跨境汇款入金，支持 USDT 合规出金，也可以入金到美股券商。
 
-如果你有境外银行开通需求、资金中转需求的话，建议尽快开通一下 iFAST，这算是目前大陆用户开户门槛最低的境外虚拟银行了，大家可以参考我之前出的这期 iFAST 从 0 到 1 开通教程 [iFAST 开户入金教程](<../../01-美股投资/01-香港境外银行/08-英国 iFAST 开户-入金教程：大陆用户从 0 到 1 线上开户入金.md>)
+如果你有境外银行开通需求、资金中转需求的话，建议尽快开通一下 iFAST，这算是目前大陆用户开户门槛最低的境外虚拟银行了，大家可以参考[iFAST 开户入金教程](<../../01-美股投资/01-香港境外银行/08-英国 iFAST 开户-入金教程：大陆用户从 0 到 1 线上开户入金.md>)。通过我的[iFAST 专属推荐链接](https://www.ifastgb.com/tellafriend/tianyul9111?campaignId=34&campaignSource=MGM_CAMPAIGN)注册，或在申请过程中输入推荐码 **QV1C2TT5A5**，存入 **£1,000** 即可获得 **£50** 奖励（须遵守相关条款和条件）：
+
+> 🎁 [iFAST 奕丰环球银行：开户 iFAST 奕丰环球银行，存入 £1,000 领 £50 奖励](https://www.ifastgb.com/tellafriend/tianyul9111?campaignId=34&campaignSource=MGM_CAMPAIGN)（邀请码：QV1C2TT5A5）
 
 如果你已经有 iFAST，那就跟着我一步步完成入金 Wise 的操作。
 

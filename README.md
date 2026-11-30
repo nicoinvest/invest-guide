@@ -43,7 +43,7 @@
 
 你可以按照主题阅读，也可以直接全局搜索当前需要解决的问题。
 
-目前共收录 <!-- sync:count -->329<!-- /sync:count --> 篇教程，每周一从网站自动同步更新。
+目前共收录 <!-- sync:count -->340<!-- /sync:count --> 篇教程，每周一从网站自动同步更新。
 
 如果你喜欢网站阅读，可以前往 [投资导航](https://invest-nav.com/)；喜欢跟着视频学习，可以看我的 [YouTube 频道](https://www.youtube.com/@NicoGrowthz)。
 
@@ -149,16 +149,16 @@
 每周自动从[投资导航网站](https://invest-nav.com/)同步，下面是最新上线的 10 篇：
 
 <!-- sync:latest:start -->
-- 2026-11-21 · [期权车轮策略（Wheel Strategy）教程：用 Sell Put + Covered Call 打造循环现金流](<./01-美股投资/08-美股期权/01-期权车轮策略（Wheel Strategy）教程：用 Sell Put + Covered Call 打造循环现金流.md>)
-- 2026-11-21 · [美股期权最少多少钱能买？100 股乘数、行权价、实值虚值和时间价值怎么算](<./01-美股投资/08-美股期权/02-美股期权最少多少钱能买？100 股乘数、行权价、实值虚值和时间价值怎么算.md>)
-- 2026-11-21 · [LEAPS 长期期权是什么？用 1 年以上深度实值 Call 替代美股正股，怎么算杠杆、成本和风险](<./01-美股投资/08-美股期权/03-LEAPS 长期期权是什么？用 1 年以上深度实值 Call 替代美股正股，怎么算杠杆、成本和风险.md>)
-- 2026-11-21 · [Sell Put 是什么？现金担保卖看跌期权教程：一边收权利金，一边打折买美股](<./01-美股投资/08-美股期权/04-Sell Put 是什么？现金担保卖看跌期权教程：一边收权利金，一边打折买美股.md>)
-- 2026-11-21 · [Covered Call 备兑看涨期权怎么玩？手握 100 股美股每月“收租”，和买 JEPI/JEPQ 哪个划算](<./01-美股投资/08-美股期权/05-Covered Call 备兑看涨期权怎么玩？手握 100 股美股每月“收租”，和买 JEPI-JEPQ 哪个划算.md>)
-- 2026-11-21 · [大陆用户怎么买美股期权？券商手续费对比、期权权限等级、交易时间与账户选择](./01-美股投资/08-美股期权/06-大陆用户怎么买美股期权？券商手续费对比、期权权限等级、交易时间与账户选择.md)
-- 2026-11-21 · [期权价差和保护策略入门：垂直价差（Vertical Spread）、保护性 Put 与领口策略怎么用](<./01-美股投资/08-美股期权/07-期权价差和保护策略入门：垂直价差（Vertical Spread）、保护性 Put 与领口策略怎么用.md>)
-- 2026-11-21 · [期权买方和卖方哪个更容易赚钱？胜率、赔率、保证金和裸卖风险一次对比](./01-美股投资/08-美股期权/08-期权买方和卖方哪个更容易赚钱？胜率、赔率、保证金和裸卖风险一次对比.md)
-- 2026-11-21 · [末日期权（0DTE）和财报期权能玩吗？散户做美股期权亏钱的 6 大陷阱与仓位纪律](<./01-美股投资/08-美股期权/09-末日期权（0DTE）和财报期权能玩吗？散户做美股期权亏钱的 6 大陷阱与仓位纪律.md>)
-- 2026-11-21 · [美股期权链怎么看？合约代码、买卖价差、成交量和未平仓量怎么选合约](./01-美股投资/08-美股期权/10-美股期权链怎么看？合约代码、买卖价差、成交量和未平仓量怎么选合约.md)
+- 2026-11-29 · [2026 大陆用户怎么订阅 Google Gemini？无门槛从 0 到 1 开通 Pro / Ultra（附美国免税州省税教程）](<./05-AI与效率/01-AI实操教程/11-2026 大陆用户怎么订阅 Google Gemini？无门槛从 0 到 1 开通 Pro - Ultra（附美国免税州省税教程）.md>)
+- 2026-11-24 · [现货杠杆交易怎么玩？借币做多做空、全仓逐仓、借币利息和永续合约有什么区别](./02-加密货币/05-交易与理财/32-现货杠杆交易怎么玩？借币做多做空、全仓逐仓、借币利息和永续合约有什么区别.md)
+- 2026-11-24 · [加密货币期权怎么玩？比特币和以太坊期权入门：买方卖方、到期行权和永续合约的区别](./02-加密货币/05-交易与理财/31-加密货币期权怎么玩？比特币和以太坊期权入门：买方卖方、到期行权和永续合约的区别.md)
+- 2026-11-24 · [盘口、订单簿、深度图和 Maker/Taker 是什么？只做 Maker、OCO 和追踪止损怎么省手续费与控滑点](<./02-加密货币/05-交易与理财/30-盘口、订单簿、深度图和 Maker-Taker 是什么？只做 Maker、OCO 和追踪止损怎么省手续费与控滑点.md>)
+- 2026-11-24 · [统一交易账户（UTA）和组合保证金是什么？欧易、Bybit、Bitget 账户模式怎么选，跨币种抵押会连累现货吗](<./02-加密货币/05-交易与理财/29-统一交易账户（UTA）和组合保证金是什么？欧易、Bybit、Bitget 账户模式怎么选，跨币种抵押会连累现货吗.md>)
+- 2026-11-24 · [永续合约 vs 交割合约、U 本位 vs 币本位怎么选？标记价格、双向持仓和 ADL 自动减仓一次讲清](<./02-加密货币/05-交易与理财/28-永续合约 vs 交割合约、U 本位 vs 币本位怎么选？标记价格、双向持仓和 ADL 自动减仓一次讲清.md>)
+- 2026-11-24 · [币圈技术指标入门：MACD、RSI、布林带怎么看？金叉死叉、顶底背离和假信号避坑](./02-加密货币/05-交易与理财/27-币圈技术指标入门：MACD、RSI、布林带怎么看？金叉死叉、顶底背离和假信号避坑.md)
+- 2026-11-24 · [K 线形态与趋势结构怎么看？头肩顶、双底、三角形突破、假突破和成交量确认](<./02-加密货币/05-交易与理财/26-K 线形态与趋势结构怎么看？头肩顶、双底、三角形突破、假突破和成交量确认.md>)
+- 2026-11-24 · [币圈合约数据怎么看？未平仓量（OI）、大户多空比、爆仓热力图和资金费率组合判断情绪](./02-加密货币/05-交易与理财/25-币圈合约数据怎么看？未平仓量（OI）、大户多空比、爆仓热力图和资金费率组合判断情绪.md)
+- 2026-11-24 · [合约网格和马丁格尔机器人怎么玩？和现货网格差在哪，参数怎么设才不容易爆仓](./02-加密货币/05-交易与理财/24-合约网格和马丁格尔机器人怎么玩？和现货网格差在哪，参数怎么设才不容易爆仓.md)
 <!-- sync:latest:end -->
 
 <a id="tools"></a>
@@ -241,7 +241,7 @@ invest-guide/
 
 ## English
 
-**Nico’s Investment Guide** is a free, Chinese-language handbook for investors in mainland China who want to invest in US stocks and crypto: opening Hong Kong and offshore bank accounts, choosing a US broker (Charles Schwab, Interactive Brokers, Fosun, uSMART and more), moving money in and out, QDII funds, ETFs, buying Bitcoin, and long-term investing mindset. It currently has <!-- sync:count -->329<!-- /sync:count --> step-by-step tutorials, synced every week from [invest-nav.com](https://invest-nav.com/), plus free tools such as a portfolio tracker, QDII quota checker and DCA calculator.
+**Nico’s Investment Guide** is a free, Chinese-language handbook for investors in mainland China who want to invest in US stocks and crypto: opening Hong Kong and offshore bank accounts, choosing a US broker (Charles Schwab, Interactive Brokers, Fosun, uSMART and more), moving money in and out, QDII funds, ETFs, buying Bitcoin, and long-term investing mindset. It currently has <!-- sync:count -->340<!-- /sync:count --> step-by-step tutorials, synced every week from [invest-nav.com](https://invest-nav.com/), plus free tools such as a portfolio tracker, QDII quota checker and DCA calculator.
 
 ## 内容使用说明
 

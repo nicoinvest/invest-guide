@@ -63,7 +63,6 @@
 
 ![Bybit Card + 香港支付宝出金 USDT 教程：注册绑卡篇（图 1–16）](https://pub-f5a7bf3ec58b4dbea87a9eb7feddfabe.r2.dev/tutorial-images/tutorial-content/1753912714353_70n6o6.jpeg)
 
-
 ## 2. 出金篇
 
 绑定好 Bybit 卡之后，我们使用扫码的方式，完成香港支付宝➡️大陆支付宝的出金。
@@ -80,7 +79,7 @@
 
 5. 如图 8 所示，我的大陆支付宝也成功收到了这笔 299 元的付款。
 
-![Bybit Card + 香港支付宝出金 USDT 教程：出金篇（图 1、2、5、6、7、8）](https://pub-f5a7bf3ec58b4dbea87a9eb7feddfabe.r2.dev/tutorial-images/tutorial-content/1753913034010_cmhqbg.jpeg)
+![Bybit Card + 香港支付宝出金 USDT 教程：出金篇（图 1–8）](https://pub-f5a7bf3ec58b4dbea87a9eb7feddfabe.r2.dev/tutorial-images/tutorial-content/1753913034010_cmhqbg.jpeg)
 
 ## 3. 汇率篇
 
@@ -112,7 +111,6 @@ Bybit Card 搭配香港支付宝出金其实是有额度的，我们从图中可
 
 不过据说一张卡只能绑定 3 个香港支付宝，你手机号多的话可以去实测看看～
 ![Bybit Card + 香港支付宝出金 USDT 教程：额度篇（配图 1）](https://pub-f5a7bf3ec58b4dbea87a9eb7feddfabe.r2.dev/tutorial-images/tutorial-content/1753913152058_iwag8k.jpeg)
-
 
 如果你在注册香港支付宝、绑定 Bybit Card、出金过程中遇到任何问题，可以加入我的电报群，与群友交流，我也会在群中解答问题：https://t.me/nico_invest_bot?start=yt
 

@@ -10,7 +10,11 @@ iFAST 是一家英国受监管的数字银行，它的优点是支持大陆用�
 
 在今天这篇推文教程中，我会一步步给大家演示如何使用 iFAST 入金长桥券商。
 
-如果你还没有 iFAST，请参考我这期视频教程，一步步在线上开通。其中包含详细的 iFAST 的开户流程。加上审核时间，大概不到一周就可以成功开通：https://youtube.com/watch?v=QifobkjKlQQ
+如果你还没有 iFAST，可以通过我的[iFAST 专属推荐链接](https://www.ifastgb.com/tellafriend/tianyul9111?campaignId=34&campaignSource=MGM_CAMPAIGN)线上开户，或在申请过程中输入推荐码 **QV1C2TT5A5**，存入 **£1,000** 即可获得 **£50** 奖励（须遵守相关条款和条件）。完整开户步骤可以参考[英国 iFAST 开户/入金教程](<../01-香港境外银行/08-英国 iFAST 开户-入金教程：大陆用户从 0 到 1 线上开户入金.md>)或这期视频教程（加上审核大概不到一周就能开通）：https://youtube.com/watch?v=QifobkjKlQQ
+
+**还没开通 iFAST 账户？先用下方专属链接开户，填推荐码 QV1C2TT5A5 领 £50 奖励：**
+
+> 🎁 [iFAST 奕丰环球银行：开户 iFAST 奕丰环球银行，存入 £1,000 领 £50 奖励](https://www.ifastgb.com/tellafriend/tianyul9111?campaignId=34&campaignSource=MGM_CAMPAIGN)（邀请码：QV1C2TT5A5）
 
 ## 1. 入金原理
 

@@ -60,7 +60,9 @@ USDT 赚到了，怎么换回人民币？C2C 卖币怕冻卡，走银行又不�
 - **要准备**：海妖（大陆身份证可以注册）、iFAST、Wise；
 - **主要风险**：新账号快进快出容易触发风控，要先养号一周以上；不要直接从海妖出金到 Wise。
 
-完整步骤看[海妖出金到 iFAST 教程](<./04-Kraken 海妖交易所出金教程：USDT 换英镑出金到 iFAST，再转 Wise（2026 实测）.md>)。
+完整步骤看[海妖出金到 iFAST 教程](<./04-Kraken 海妖交易所出金教程：USDT 换英镑出金到 iFAST，再转 Wise（2026 实测）.md>)。还没有 iFAST 账户的话，可先看[iFAST 开户教程](<../../01-美股投资/01-香港境外银行/08-英国 iFAST 开户-入金教程：大陆用户从 0 到 1 线上开户入金.md>)，通过我的[专属推荐链接](https://www.ifastgb.com/tellafriend/tianyul9111?campaignId=34&campaignSource=MGM_CAMPAIGN)开户或在申请过程中填推荐码 **QV1C2TT5A5**，存入 £1,000 即可获得 £50 奖励（须遵守相关条款和条件）：
+
+> 🎁 [iFAST 奕丰环球银行：开户 iFAST 奕丰环球银行，存入 £1,000 领 £50 奖励](https://www.ifastgb.com/tellafriend/tianyul9111?campaignId=34&campaignSource=MGM_CAMPAIGN)（邀请码：QV1C2TT5A5）
 
 ### 4. Neverless 换欧元，转到 Wise
 
