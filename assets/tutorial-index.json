@@ -48,8 +48,8 @@
       "path": "01-美股投资/01-香港境外银行/06-澳门蚂蚁银行开户教程：无门槛投资美股 + 支付宝无损出金.md",
       "websiteUrl": "https://invest-nav.com/tutorials/hk-banks/text/macau-ant-bank/",
       "websiteTutorialId": "959001e1-5d5f-4c4e-b77d-55b995dd0723",
-      "markdownSha256": "bbcd27ce9bc7ce104d253f4d047b759e93ff93b454df68bcf84223b1a7934be5",
-      "websiteContentSha256": "ab34ed87ae31f8434c50038e91a4711c099786b97e51d7c68967f2d0bd6de609"
+      "markdownSha256": "9a7af261ef79536423d2d6ca3ef086a1231c0715c00e60679edc4ec8fc09309e",
+      "websiteContentSha256": "f3bf46048e7c69b5ebf3e1bbd4a8d3f360d37c551f112478ab3bac5ae17c6bb6"
     },
     {
       "title": "跨境支付通教程：内地秒级汇款到香港银行账户",
@@ -120,8 +120,8 @@
       "path": "01-美股投资/01-香港境外银行/15-大陆用户开通港卡必读指南：翻越金融长城，为什么必须人手一个香港银行账户？.md",
       "websiteUrl": "https://invest-nav.com/tutorials/hk-banks/text/why-hk-bank-account/",
       "websiteTutorialId": "d03f860d-99a2-4952-b9aa-29eb9ba50c3f",
-      "markdownSha256": "c16ee482e65b0ff722dbd35c6bb0420018e5a4b070fdbb96f8f25b762c25d931",
-      "websiteContentSha256": "e29c666161e5c1ec228b407fbceae1249cab8d0bb78741aaa73f81eb256e2f02"
+      "markdownSha256": "4bfb72014d2e255596ff302a0d5756c97bfd358a6e4507974fc4ae00a5cd629e",
+      "websiteContentSha256": "534cf9f9a3d2e59a27ed5a7b93591596d1be6ff36b8cfb4f2bb65c76689519b9"
     },
     {
       "title": "香港银行卡怎么选：汇丰、中银香港、众安、蚂蚁、大象（天星）、建行亚洲开户门槛和用途对比",
@@ -220,12 +220,52 @@
       "websiteContentSha256": "80c7143e2beeb3b7cadb2d2717ab8d543e414a51ed0a698e0216f7b2b910e06a"
     },
     {
+      "title": "年底去香港澳门旅游，顺手把这几件事办了：港卡、澳门账户、美港股券商和手机卡一站式攻略（2026 年 12 月版）",
+      "path": "01-美股投资/01-香港境外银行/28-年底去香港澳门旅游，顺手把这几件事办了：港卡、澳门账户、美港股券商和手机卡一站式攻略（2026 年 12 月版）.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/hk-banks/text/hk-macau-travel-bank-broker-guide/",
+      "websiteTutorialId": "6fb2940b-8fb4-4597-b71e-8031e94175cc",
+      "markdownSha256": "6193cae6823207fc4120c4018fb2908b1bdb6e44d5d187b72ef8918cb892502b",
+      "websiteContentSha256": "f0bf58ff0333f6f209184d715cef879aaecee0e791afd4a69e8683851e720552"
+    },
+    {
+      "title": "众安银行 ZA Bank 邀请码是多少？开户在哪填、4 种礼券怎么领才不失效（2026）",
+      "path": "01-美股投资/01-香港境外银行/29-众安银行 ZA Bank 邀请码是多少？开户在哪填、4 种礼券怎么领才不失效（2026）.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/hk-banks/text/za-bank-invite-code/",
+      "websiteTutorialId": "aef2e8c1-c0d5-432d-9233-a2775453b8db",
+      "markdownSha256": "bf3c3f7ee457301997984027a54463f3ec587144c57eed0869da1f6abf6881ef",
+      "websiteContentSha256": "c4ce495c99938bf72ed9b700ef80d4cf31536e4e5ba22d49972dd5204d224c56"
+    },
+    {
+      "title": "iFAST 奕丰环球银行推荐码是多少？怎么存入 £1,000 领 £50 奖励（2026）",
+      "path": "01-美股投资/01-香港境外银行/30-iFAST 奕丰环球银行推荐码是多少？怎么存入 £1,000 领 £50 奖励（2026）.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/hk-banks/text/ifast-invite-code-bonus/",
+      "websiteTutorialId": "aac99854-a13b-4447-a389-ec44595164d6",
+      "markdownSha256": "294c41ef8366624ad3799d6a177edebe95aac7ea3f7f93347d02f713d604c091",
+      "websiteContentSha256": "1641fadffa19a13fd969036d722b4194d42e74084539a993a08e29965e8a964f"
+    },
+    {
+      "title": "澳门蚂蚁银行 12 月 6.9% 港元存款值不值得存？90 天真实利息怎么算、期权和免佣卡避坑",
+      "path": "01-美股投资/01-香港境外银行/31-澳门蚂蚁银行 12 月 6.9% 港元存款值不值得存？90 天真实利息怎么算、期权和免佣卡避坑.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/hk-banks/text/macau-ant-bank-december-deposit-options-review/",
+      "websiteTutorialId": "34a8dafa-4e7a-4f01-8c3d-e28d0c9cd0fc",
+      "markdownSha256": "d3d19bbe7c17eaa4d3650c5fc59486dcc98c5cefc085d79aca1fbbd01629df14",
+      "websiteContentSha256": "d9d2388ff7dddc2acbed816cfd80f949af8ac17228a9a07dd958dfdeca04ea56"
+    },
+    {
+      "title": "澳门蚂蚁银行邀请码怎么填？12 月 6.9% 港元存款、阿里小米股票和 600 港币免佣领取顺序",
+      "path": "01-美股投资/01-香港境外银行/32-澳门蚂蚁银行邀请码怎么填？12 月 6.9% 港元存款、阿里小米股票和 600 港币免佣领取顺序.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/hk-banks/text/macau-ant-bank-invite-code-rewards/",
+      "websiteTutorialId": "3433602b-4dea-4a71-9274-a34be0c99b11",
+      "markdownSha256": "0e0b1f4db0f67e3603b59f2207a403981d51e750c939bf1e36800a78ac07c9f1",
+      "websiteContentSha256": "d3f1faa8c0e9d80d4f7455641bccc009135b81ce3c4050c49c46264f22d21aca"
+    },
+    {
       "title": "复星证券开户教程：大陆用户无门槛开户免佣",
       "path": "01-美股投资/02-美股券商/01-复星证券开户教程：大陆用户无门槛开户免佣.md",
       "websiteUrl": "https://invest-nav.com/tutorials/us-brokers/text/fosun-securities/",
       "websiteTutorialId": "d3d657e2-12cd-4337-bdb4-9d506d52ebfb",
-      "markdownSha256": "b3f9743589df034540e91d6a337fc4ce7d835f1054a87792535685b161e8625e",
-      "websiteContentSha256": "8ca444a8d9969f7848c07812fc4c1d1596e8e1ba7afc53f2e5122d35fe1155ae"
+      "markdownSha256": "89538c09962468913885abf986f404f4b9e3762a63969627b2c4f277991450da",
+      "websiteContentSha256": "04e5806f60c34ae2efe3310d7db335c6bc3d443032dc762439bd00e239b8223c"
     },
     {
       "title": "BIT 合规美股券商 + USDT 直接入金：大陆用户无门槛从 0 到 1 开户入金教程",
@@ -312,8 +352,8 @@
       "path": "01-美股投资/02-美股券商/12-港股 IPO 打新热：新手如何参与港股打新？怎么打新中签概率最高？.md",
       "websiteUrl": "https://invest-nav.com/tutorials/us-brokers/text/hongkong-stock-ipo/",
       "websiteTutorialId": "4931837e-932f-4512-969a-662b0c90d8f3",
-      "markdownSha256": "34c016aecd7b119dbaf0f6e3fb36bb6c1396a3df06bb7e3abb27156d846fcf79",
-      "websiteContentSha256": "065f241d6d6aab26a6a87ae4dd5037dad11da1d67cb54951a8f0dc3211ef4583"
+      "markdownSha256": "a5c4c1d7c7b0131518255190accc8c81baa34aef2b256f0acaaee607f33f394f",
+      "websiteContentSha256": "d3b3c84cfce51bf9acaa047f89a7b4486a81018f019455172e75939c4fe84a7e"
     },
     {
       "title": "长桥证券美元理财教程：5% 收益率稳定现金管理",
@@ -360,8 +400,8 @@
       "path": "01-美股投资/02-美股券商/18-复星证券怎么样？手续费、出金、美元交易与 App 使用体验一次看懂.md",
       "websiteUrl": "https://invest-nav.com/tutorials/us-brokers/text/fosun-securities-review/",
       "websiteTutorialId": "3b28fe94-8214-446e-b7f1-d2ccf9463d6a",
-      "markdownSha256": "cff717a4909a9399ecab8bdbc7c526e9b5ed188dcc1b483e3117cff524c2efbb",
-      "websiteContentSha256": "c277827329ebd41990922cd1270153ef54ade5ef6e212c8309e24ac48a98b412"
+      "markdownSha256": "6d6a9de99f50d27bf77a2eebb5bbd964185d2f346416bfc0c27bfb98cc72105c",
+      "websiteContentSha256": "6974784618a03e733e3d07c9f4ea31efd645988ea033e48136799e8eba7cb93e"
     },
     {
       "title": "BIT 美股靠谱吗？牌照、资金托管与出入金安全一次看懂",
@@ -480,8 +520,8 @@
       "path": "01-美股投资/02-美股券商/33-复星证券邀请码是多少？开户时在哪填、开户后忘填了怎么补（2026）.md",
       "websiteUrl": "https://invest-nav.com/tutorials/us-brokers/text/fosun-invite-code/",
       "websiteTutorialId": "05fb06f9-5592-4194-b113-a03cb73cddbb",
-      "markdownSha256": "5a9092c212d16efe4c6b349b210a1009d3e7ee2fa84534b42e2cc131ba82a4a6",
-      "websiteContentSha256": "c3d9f4cd1600e6193c4620f8cd99946a5ace4ba6ab3a05594b27ad8fc9e8b314"
+      "markdownSha256": "ece8e73fc949932703f0bc6af80ba8bd3a99dc6ecc7088cd02d53b463b44d97e",
+      "websiteContentSha256": "cea925887be548b585d2a9bb54b4fd1be2a5f32e07ff3f3f5d4594560e38bea9"
     },
     {
       "title": "盈立证券新加坡邀请码是多少？开户时在哪填、开户后忘填了怎么补（2026）",
@@ -546,6 +586,30 @@
       "websiteTutorialId": "a7a04a2b-2efa-4517-b37c-af7ffc0fbd01",
       "markdownSha256": "895d2b7bbab345cde5df273b4b188f78a71358f6faf1eb4f5e16b95a4654ee30",
       "websiteContentSha256": "45506a1d1bbdf3c4d09ce26ebb653297eda7acc8882dd26435d64001248aca92"
+    },
+    {
+      "title": "2026 美股和港股券商怎么转仓？从富途/老虎转到盈透、嘉信或复星流程、费用与避坑",
+      "path": "01-美股投资/02-美股券商/42-2026 美股和港股券商怎么转仓？从富途-老虎转到盈透、嘉信或复星流程、费用与避坑.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/us-brokers/text/us-hk-broker-stock-transfer-acats-guide/",
+      "websiteTutorialId": "55f4cac6-974a-474c-ae65-bcec2f798be0",
+      "markdownSha256": "bfe24125a2d83bddbed3851da52bbd011edf5583dab1d962c01cfe2f8cd0ae41",
+      "websiteContentSha256": "0a61667c3daa95cb30e6d7a58d77f04bb474ac83fd2e465c1c6d8a31316518e8"
+    },
+    {
+      "title": "复星证券 12 月开户奖励值不值得上车？1 万与 2 万港币真实回血、现金券门槛与平台费避坑",
+      "path": "01-美股投资/02-美股券商/43-复星证券 12 月开户奖励值不值得上车？1 万与 2 万港币真实回血、现金券门槛与平台费避坑.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/us-brokers/text/fosun-securities-december-bonus-review/",
+      "websiteTutorialId": "7f59fe4d-600c-4b3a-992b-2f6115b3f44d",
+      "markdownSha256": "f5cde5f9af3f630c5bf5ed3139c7e2641394179e76f6c734993562d24fff66bb",
+      "websiteContentSha256": "8ae33ae398b0110b6579a4924b460a838b5c225edb3cf4d521558aaf077f3e18"
+    },
+    {
+      "title": "2026 年底大陆身份证还能开哪些港美股券商？门槛、费率与 12 月新客回血真实算账",
+      "path": "01-美股投资/02-美股券商/44-2026 年底大陆身份证还能开哪些港美股券商？门槛、费率与 12 月新客回血真实算账.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/us-brokers/text/2026-mainland-us-hk-brokers-comparison-december/",
+      "websiteTutorialId": "1260e249-ab01-44aa-8011-06c245949a7f",
+      "markdownSha256": "f58a1f374fcf4c52e50ac76f72ca8b9caea8a4355605f2e395eaae11ddca4312",
+      "websiteContentSha256": "1f4a07ab41fd5731f2eddc804ebc320703b383748909ec0f65a491b8a4eac1e3"
     },
     {
       "title": "支付宝买美股基金教程：QDII 指数基金 + 美债基金最全攻略\t",
@@ -978,6 +1042,14 @@
       "websiteTutorialId": "f1fa391f-72f8-40da-bdba-3e670a12162a",
       "markdownSha256": "92533c12bc9484378c826c0134a7f16d1f890caa4f9a8ecbb3fafa4eb4358162",
       "websiteContentSha256": "f3a629bcdfff1c589a1fe2b452e7f7f680e7811009e046e8b2da3290adacc171"
+    },
+    {
+      "title": "2026 圣诞和 2027 元旦美股/港股休市时间表：跨境汇款和券商出入金什么时候会延迟？",
+      "path": "01-美股投资/05-美股基础/24-2026 圣诞和 2027 元旦美股-港股休市时间表：跨境汇款和券商出入金什么时候会延迟？.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/us-basics/text/2026-christmas-2027-new-year-us-hk-market-holidays/",
+      "websiteTutorialId": "18d054f3-4ac4-45d9-bd7d-5b25b3f2237e",
+      "markdownSha256": "4c96f979d048ae680e0591f5359ce1623b410a3ca13cb46b774ee9084357723d",
+      "websiteContentSha256": "599a2a1d65aa90f84e8e5885b75fe3dac151b6099b02cd19c530cb9ea0ef1fae"
     },
     {
       "title": "DCF 现金流折现估值法从 0 到 1 教程",
@@ -1556,12 +1628,28 @@
       "websiteContentSha256": "8ec525fa38a4ceede11300ae5ca8fa8f7015ed58e12aff9dc0ecdb3b382c24e4"
     },
     {
-      "title": "比特币周线连续 8 周收跌、11 月 ETF 失血 57.8 亿美元：守在 6 万关口附近，定投要不要停？",
+      "title": "比特币周末反弹破 4.6 万仍确认周线 9 连跌！1.4 万枚中本聪时代 BTC 异动，定投怎么办？",
       "path": "02-加密货币/01-交易所/38-比特币连跌 6 周、跌破 7 万美元：为什么一直跌，接下来看什么，定投要不要停？.md",
-      "websiteUrl": "https://invest-nav.com/tutorials/exchanges/text/bitcoin-six-week-slide-2026/",
+      "websiteUrl": "https://invest-nav.com/tutorials/crypto-insights/text/bitcoin-six-week-slide-2026/",
       "websiteTutorialId": "dd178168-9a96-43f3-b3b0-b2b4936388c6",
-      "markdownSha256": "33246398fdf28fa78f241fb389ec9fc5a5bb3f9a0bf235383354fcb273a86ba9",
-      "websiteContentSha256": "a20eadf965887aae5fbee671a494185e66a151d7f60458a1024e22c7f94f66f5"
+      "markdownSha256": "877c784746561955e4627ddc522e09821b2b58ecf61ee651f24f4f4fe9e667db",
+      "websiteContentSha256": "a333854f7a28e03f48ef45a75adaf7b144c88d459c73911410d8c7b3a3ad94cd"
+    },
+    {
+      "title": "Kraken 海妖交易所邀请码是多少？怎么开启 20% 手续费返现（2026）",
+      "path": "02-加密货币/01-交易所/39-Kraken 海妖交易所邀请码是多少？怎么开启 20% 手续费返现（2026）.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/exchanges/text/kraken-invite-code/",
+      "websiteTutorialId": "e135af2c-12b1-41fe-a69a-3b10390f1358",
+      "markdownSha256": "0d34270790b27dc025fcd606cc2b4c1add59483a6a5cef16ad23d7c8250862c9",
+      "websiteContentSha256": "cdbd150cf61186f0b95fd1f782f1967f3f86f0758a443b592ee33bb69e10705b"
+    },
+    {
+      "title": "Gate 邀请码是多少？注册时在哪填、50% 返佣怎么算、忘填了还能补吗（2026）",
+      "path": "02-加密货币/01-交易所/40-Gate 邀请码是多少？注册时在哪填、50% 返佣怎么算、忘填了还能补吗（2026）.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/exchanges/text/gate-invite-code/",
+      "websiteTutorialId": "79ee4fad-f392-46e0-adb2-db93f472207f",
+      "markdownSha256": "db2dd292da5cc21b8d6a1deec11c8823283b6320f0099dc766bcbecf3f774bf3",
+      "websiteContentSha256": "57eff9d224498b8970787e6a266dd681b29033b32191624e1ed5c15089a7b39e"
     },
     {
       "title": "加密货币和 Web3 是什么？零基础入门区块链与数字资产",
@@ -2292,12 +2380,20 @@
       "websiteContentSha256": "204c0579247fd69fbb0096ac7011b568137b38e5559222de2e8e2be7deff807c"
     },
     {
+      "title": "2026 年底前必做的 5 件事：5 万美元外汇额度清零、港卡保卡、W-8BEN 检查与双旦福利汇总",
+      "path": "03-出入金与资金流转/01-出入金/28-2026 年底前必做的 5 件事：5 万美元外汇额度清零、港卡保卡、W-8BEN 检查与双旦福利汇总.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/fund-transfer/text/year-end-2026-fx-quota-broker-checklist/",
+      "websiteTutorialId": "9adff482-430d-4c32-8ffe-ba0a9a8f3b2e",
+      "markdownSha256": "29db28a08583b88649b2453c3ea33fe62fa305401da44bfc7e013582692dda2a",
+      "websiteContentSha256": "d7aa9bd8f61f4332a0bcab72dbb3a3e2d8788c0dcfeea540566836723d92c41b"
+    },
+    {
       "title": "Xesim + Club SIM：大陆用户获取海外手机号实操教程",
       "path": "03-出入金与资金流转/02-海外电话卡/01-Xesim + Club SIM：大陆用户获取海外手机号实操教程.md",
       "websiteUrl": "https://invest-nav.com/tutorials/overseas-sim/text/xesim-club-sim/",
       "websiteTutorialId": "9d75042c-809c-41f3-874b-839078b11c67",
-      "markdownSha256": "7ad0a0b3fd405c7e75275358977cb6e10b061b6fe3e151780d197a2ae1766fe6",
-      "websiteContentSha256": "88c838ad8835e1daf95c51fb9edc989b531a883df81bb160254700a355ff99ee"
+      "markdownSha256": "5292c83b8dc4e436be3e272929757a8d0d66e236cdacb38f208dd6a83ef41616",
+      "websiteContentSha256": "e10c8a9f2f5da42d3ba2ba178b6f8223437164906378bbf3d336d87811e31cf9"
     },
     {
       "title": "Giffgaff 英国手机卡教程：大陆用户无门槛开通",
@@ -2314,6 +2410,14 @@
       "websiteTutorialId": "b670384b-9c08-4e75-913c-600db71290a6",
       "markdownSha256": "3407d3939713fcbf94382c98a73cdc4410743de69a87bb14692082646a5aa19a",
       "websiteContentSha256": "73e7b1541f4ddec511712a322ee630d4e9ae3ea9a6dc5621b2915c911a92b3eb"
+    },
+    {
+      "title": "Xesim X7 蓝牙 eSIM 卡购买与使用教程：国行 iPhone、华为鸿蒙、安卓从 0 到 1 写入海外 eSIM（2026 实测）",
+      "path": "03-出入金与资金流转/02-海外电话卡/04-Xesim X7 蓝牙 eSIM 卡购买与使用教程：国行 iPhone、华为鸿蒙、安卓从 0 到 1 写入海外 eSIM（2026 实测）.md",
+      "websiteUrl": "https://invest-nav.com/tutorials/overseas-sim/text/xesim-x7-guide/",
+      "websiteTutorialId": "f648c6e5-4567-43d0-b320-35e38ae839ca",
+      "markdownSha256": "e8bd30bef75becbe122a78b69d869d7a08038f83558ac52df07e07f0b76a21ff",
+      "websiteContentSha256": "9cbee29d668bcb2bde7d2a75aa3ed2494b230d5ecf9d27b4d9b4b68089983475"
     },
     {
       "title": "如何注册美区/港区苹果 ID？大陆用户注册海外苹果 ID 教程",

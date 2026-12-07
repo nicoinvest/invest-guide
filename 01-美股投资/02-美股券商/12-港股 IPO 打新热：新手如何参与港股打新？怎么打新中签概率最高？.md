@@ -256,7 +256,7 @@
 
 对于开户感兴趣的朋友可以参考这期教程 [复星证券开户教程](./01-复星证券开户教程：大陆用户无门槛开户免佣.md)
 
-通过专属邀请链接开户，入金 1 万等值港币，终身免佣港美股（对标长桥）；入金 2 万等值港币，400 港币现金卡奖励  https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn
+通过专属邀请链接开户，12.4–12.20 限时加码：净入资 1 万港币享港美股・期权终身 0 佣 + 加码 HK$188 现金券，叠加净入资 2 万港币再拿 HK$300 现金交易券  https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn
 
 当然香港还有很多合规的支持港股打新的券商，但我自己没有用过，这里就不再对比了。
 

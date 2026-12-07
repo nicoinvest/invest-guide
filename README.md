@@ -43,7 +43,7 @@
 
 你可以按照主题阅读，也可以直接全局搜索当前需要解决的问题。
 
-目前共收录 <!-- sync:count -->340<!-- /sync:count --> 篇教程，每周一从网站自动同步更新。
+目前共收录 <!-- sync:count -->353<!-- /sync:count --> 篇教程，每周一从网站自动同步更新。
 
 如果你喜欢网站阅读，可以前往 [投资导航](https://invest-nav.com/)；喜欢跟着视频学习，可以看我的 [YouTube 频道](https://www.youtube.com/@NicoGrowthz)。
 
@@ -149,16 +149,16 @@
 每周自动从[投资导航网站](https://invest-nav.com/)同步，下面是最新上线的 10 篇：
 
 <!-- sync:latest:start -->
-- 2026-11-29 · [2026 大陆用户怎么订阅 Google Gemini？无门槛从 0 到 1 开通 Pro / Ultra（附美国免税州省税教程）](<./05-AI与效率/01-AI实操教程/11-2026 大陆用户怎么订阅 Google Gemini？无门槛从 0 到 1 开通 Pro - Ultra（附美国免税州省税教程）.md>)
-- 2026-11-24 · [现货杠杆交易怎么玩？借币做多做空、全仓逐仓、借币利息和永续合约有什么区别](./02-加密货币/05-交易与理财/32-现货杠杆交易怎么玩？借币做多做空、全仓逐仓、借币利息和永续合约有什么区别.md)
-- 2026-11-24 · [加密货币期权怎么玩？比特币和以太坊期权入门：买方卖方、到期行权和永续合约的区别](./02-加密货币/05-交易与理财/31-加密货币期权怎么玩？比特币和以太坊期权入门：买方卖方、到期行权和永续合约的区别.md)
-- 2026-11-24 · [盘口、订单簿、深度图和 Maker/Taker 是什么？只做 Maker、OCO 和追踪止损怎么省手续费与控滑点](<./02-加密货币/05-交易与理财/30-盘口、订单簿、深度图和 Maker-Taker 是什么？只做 Maker、OCO 和追踪止损怎么省手续费与控滑点.md>)
-- 2026-11-24 · [统一交易账户（UTA）和组合保证金是什么？欧易、Bybit、Bitget 账户模式怎么选，跨币种抵押会连累现货吗](<./02-加密货币/05-交易与理财/29-统一交易账户（UTA）和组合保证金是什么？欧易、Bybit、Bitget 账户模式怎么选，跨币种抵押会连累现货吗.md>)
-- 2026-11-24 · [永续合约 vs 交割合约、U 本位 vs 币本位怎么选？标记价格、双向持仓和 ADL 自动减仓一次讲清](<./02-加密货币/05-交易与理财/28-永续合约 vs 交割合约、U 本位 vs 币本位怎么选？标记价格、双向持仓和 ADL 自动减仓一次讲清.md>)
-- 2026-11-24 · [币圈技术指标入门：MACD、RSI、布林带怎么看？金叉死叉、顶底背离和假信号避坑](./02-加密货币/05-交易与理财/27-币圈技术指标入门：MACD、RSI、布林带怎么看？金叉死叉、顶底背离和假信号避坑.md)
-- 2026-11-24 · [K 线形态与趋势结构怎么看？头肩顶、双底、三角形突破、假突破和成交量确认](<./02-加密货币/05-交易与理财/26-K 线形态与趋势结构怎么看？头肩顶、双底、三角形突破、假突破和成交量确认.md>)
-- 2026-11-24 · [币圈合约数据怎么看？未平仓量（OI）、大户多空比、爆仓热力图和资金费率组合判断情绪](./02-加密货币/05-交易与理财/25-币圈合约数据怎么看？未平仓量（OI）、大户多空比、爆仓热力图和资金费率组合判断情绪.md)
-- 2026-11-24 · [合约网格和马丁格尔机器人怎么玩？和现货网格差在哪，参数怎么设才不容易爆仓](./02-加密货币/05-交易与理财/24-合约网格和马丁格尔机器人怎么玩？和现货网格差在哪，参数怎么设才不容易爆仓.md)
+- 2026-12-04 · [2026 年底大陆身份证还能开哪些港美股券商？门槛、费率与 12 月新客回血真实算账](<./01-美股投资/02-美股券商/44-2026 年底大陆身份证还能开哪些港美股券商？门槛、费率与 12 月新客回血真实算账.md>)
+- 2026-12-04 · [复星证券 12 月开户奖励值不值得上车？1 万与 2 万港币真实回血、现金券门槛与平台费避坑](<./01-美股投资/02-美股券商/43-复星证券 12 月开户奖励值不值得上车？1 万与 2 万港币真实回血、现金券门槛与平台费避坑.md>)
+- 2026-12-03 · [澳门蚂蚁银行邀请码怎么填？12 月 6.9% 港元存款、阿里小米股票和 600 港币免佣领取顺序](<./01-美股投资/01-香港境外银行/32-澳门蚂蚁银行邀请码怎么填？12 月 6.9% 港元存款、阿里小米股票和 600 港币免佣领取顺序.md>)
+- 2026-12-03 · [澳门蚂蚁银行 12 月 6.9% 港元存款值不值得存？90 天真实利息怎么算、期权和免佣卡避坑](<./01-美股投资/01-香港境外银行/31-澳门蚂蚁银行 12 月 6.9% 港元存款值不值得存？90 天真实利息怎么算、期权和免佣卡避坑.md>)
+- 2026-12-03 · [2026 年底前必做的 5 件事：5 万美元外汇额度清零、港卡保卡、W-8BEN 检查与双旦福利汇总](<./03-出入金与资金流转/01-出入金/28-2026 年底前必做的 5 件事：5 万美元外汇额度清零、港卡保卡、W-8BEN 检查与双旦福利汇总.md>)
+- 2026-12-03 · [2026 美股和港股券商怎么转仓？从富途/老虎转到盈透、嘉信或复星流程、费用与避坑](<./01-美股投资/02-美股券商/42-2026 美股和港股券商怎么转仓？从富途-老虎转到盈透、嘉信或复星流程、费用与避坑.md>)
+- 2026-12-03 · [2026 圣诞和 2027 元旦美股/港股休市时间表：跨境汇款和券商出入金什么时候会延迟？](<./01-美股投资/05-美股基础/24-2026 圣诞和 2027 元旦美股-港股休市时间表：跨境汇款和券商出入金什么时候会延迟？.md>)
+- 2026-12-03 · [Gate 邀请码是多少？注册时在哪填、50% 返佣怎么算、忘填了还能补吗（2026）](<./02-加密货币/01-交易所/40-Gate 邀请码是多少？注册时在哪填、50% 返佣怎么算、忘填了还能补吗（2026）.md>)
+- 2026-12-03 · [iFAST 奕丰环球银行推荐码是多少？怎么存入 £1,000 领 £50 奖励（2026）](<./01-美股投资/01-香港境外银行/30-iFAST 奕丰环球银行推荐码是多少？怎么存入 £1,000 领 £50 奖励（2026）.md>)
+- 2026-12-03 · [Kraken 海妖交易所邀请码是多少？怎么开启 20% 手续费返现（2026）](<./02-加密货币/01-交易所/39-Kraken 海妖交易所邀请码是多少？怎么开启 20% 手续费返现（2026）.md>)
 <!-- sync:latest:end -->
 
 <a id="tools"></a>
@@ -241,7 +241,7 @@ invest-guide/
 
 ## English
 
-**Nico’s Investment Guide** is a free, Chinese-language handbook for investors in mainland China who want to invest in US stocks and crypto: opening Hong Kong and offshore bank accounts, choosing a US broker (Charles Schwab, Interactive Brokers, Fosun, uSMART and more), moving money in and out, QDII funds, ETFs, buying Bitcoin, and long-term investing mindset. It currently has <!-- sync:count -->340<!-- /sync:count --> step-by-step tutorials, synced every week from [invest-nav.com](https://invest-nav.com/), plus free tools such as a portfolio tracker, QDII quota checker and DCA calculator.
+**Nico’s Investment Guide** is a free, Chinese-language handbook for investors in mainland China who want to invest in US stocks and crypto: opening Hong Kong and offshore bank accounts, choosing a US broker (Charles Schwab, Interactive Brokers, Fosun, uSMART and more), moving money in and out, QDII funds, ETFs, buying Bitcoin, and long-term investing mindset. It currently has <!-- sync:count -->353<!-- /sync:count --> step-by-step tutorials, synced every week from [invest-nav.com](https://invest-nav.com/), plus free tools such as a portfolio tracker, QDII quota checker and DCA calculator.
 
 ## 内容使用说明
 
