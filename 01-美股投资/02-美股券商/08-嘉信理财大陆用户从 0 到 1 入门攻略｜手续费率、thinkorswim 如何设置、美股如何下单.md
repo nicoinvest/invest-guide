@@ -12,7 +12,7 @@
 
 很多朋友跟着操作之后，成功开好了账户，入了金，但是却被嘉信理财复杂的界面给直接劝退了，感觉比盈透还要难用。
 
-这一点确实是美国本土老券商的通病，UI 界面和香港中资券商有非常大的差距，完全不是一个时代的产物。
+这一点确实是美国本土老券商的通病，UI 界面和香港中资券商有非常大的差距，完全不是一个时代的产物。如果你还没重仓、更习惯中文 App 界面和港美股一站式交易，也可以顺手对比支持大陆线上开户、港美股・期权终身免佣的[复星证券专属开户通道](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码 `PWZYR2`）。
 
 但其实对于我们投资美股的用户来说，只需要掌握其中最基本的一些功能操作，就可以完全满足日常的使用需求。
 
@@ -515,9 +515,9 @@ paper money 的意思就是模拟账户，它除了钱不是真实的以外，�
 >
 > [BIT 美股券商开户入金教程](<./02-BIT 合规美股券商 + USDT 直接入金：大陆用户无门槛从 0 到 1 开户入金教程.md>)
 
-> 🎁 [复星证券：注册复星证券，入金 1 万港币终身免佣港美股](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
+> 🎁 [复星证券：复星证券 12.4–12.20 限时加码：入金 1 万享港美股/期权终身 0 佣 + 最高领 HK$488 现金券](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
 
-> 🎁 [BIT 美股券商：注册 BIT，最高可得 375 美元新人福利](https://www.bit.com/zh/us-stock-intro?invite_code=nico)（邀请码：nico）
+> 🎁 [BIT 美股券商：注册 BIT，双旦活动最高可得 335U+ 新人福利（叠加首次电汇补贴）](https://www.bit.com/zh/us-stock-intro?invite_code=nico)（邀请码：nico）
 
 嘉信理财怎么买期权、怎么买美债、怎么出金，后来我都单独写了教程，链接放在下面的「延伸阅读」里。
 

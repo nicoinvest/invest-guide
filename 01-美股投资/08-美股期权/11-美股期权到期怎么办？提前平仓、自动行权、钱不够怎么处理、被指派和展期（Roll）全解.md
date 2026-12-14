@@ -106,7 +106,7 @@
 
 **准备实盘交易美股期权？先选一家支持期权组合与展期的合规券商**
 
-> 🎁 [盈透证券 IBKR：通过推荐链接开户盈透，最高领 1000 美元 IBKR 股票](https://www.interactivebrokers.com/referral/tianyu263)
+> 🎁 [复星证券：复星证券 12.4–12.20 限时加码：入金 1 万享港美股/期权终身 0 佣 + 最高领 HK$488 现金券](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
 
 ## 4. 还没到期就被行权？美式期权的提前被指派（Early Assignment）
 
@@ -178,15 +178,13 @@
 
 **复星国际证券**：港资持牌券商，大陆身份证线上开户，中文界面贴近国内软件习惯，查看期权到期提醒直观。完整步骤看 [复星证券开户教程](../02-美股券商/01-复星证券开户教程：大陆用户无门槛开户免佣.md)。
 
-> 🎁 [复星证券：注册复星证券，入金 1 万港币终身免佣港美股](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
+> 🎁 [复星证券：复星证券 12.4–12.20 限时加码：入金 1 万享港美股/期权终身 0 佣 + 最高领 HK$488 现金券](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
 
 **盈透证券（IBKR）**：老牌美国本土券商，内置标准化期权展期组合单工具与清晰的到期后保证金预测指标，合约费和换汇成本低，适合中长期做期权策略。开户攻略看 [盈透券商开户攻略](<../02-美股券商/05-盈透券商大陆用户从 0 到 1 线上保姆级开户攻略｜Interactive Brokers｜IBKR｜免除 CRS.md>)。
 
-> 🎁 [盈透证券 IBKR：通过推荐链接开户盈透，最高领 1000 美元 IBKR 股票](https://www.interactivebrokers.com/referral/tianyu263)
-
 **BIT 美股**：手里有 USDT、暂时没有香港银行卡的朋友，可直接用稳定币入金交易美股与美股期权。流程看 [BIT 美股开户入金教程](<../02-美股券商/02-BIT 合规美股券商 + USDT 直接入金：大陆用户无门槛从 0 到 1 开户入金教程.md>)。
 
-> 🎁 [BIT 美股券商：注册 BIT，最高可得 375 美元新人福利](https://www.bit.com/zh/us-stock-intro?invite_code=nico)（邀请码：nico）
+> 🎁 [BIT 美股券商：注册 BIT，双旦活动最高可得 335U+ 新人福利（叠加首次电汇补贴）](https://www.bit.com/zh/us-stock-intro?invite_code=nico)（邀请码：nico）
 
 ## 写在最后
 

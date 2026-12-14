@@ -122,7 +122,7 @@
 
 **想用组合单做垂直价差或领口策略？大陆身份证就能开支持期权的账户**
 
-> 🎁 [复星证券：注册复星证券，入金 1 万港币终身免佣港美股](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
+> 🎁 [复星证券：复星证券 12.4–12.20 限时加码：入金 1 万享港美股/期权终身 0 佣 + 最高领 HK$488 现金券](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
 
 ## 4. 领口策略（Collar）：用收益封顶换近乎免费的防护
 
@@ -205,15 +205,13 @@
 
 **复星国际证券**：港资持牌券商，大陆身份证线上即可开户，中文界面顺手，支持美股正股与期权交易。完整步骤看 [复星证券开户教程](../02-美股券商/01-复星证券开户教程：大陆用户无门槛开户免佣.md)。
 
-> 🎁 [复星证券：注册复星证券，入金 1 万港币终身免佣港美股](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
+> 🎁 [复星证券：复星证券 12.4–12.20 限时加码：入金 1 万享港美股/期权终身 0 佣 + 最高领 HK$488 现金券](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
 
 **盈透证券（IBKR）**：老牌美国本土券商，组合限价单（Combo Order）功能成熟，合约费率低、换汇点差小，非常适合进阶操作垂直价差与领口对冲。开户流程看 [盈透券商开户攻略](<../02-美股券商/05-盈透券商大陆用户从 0 到 1 线上保姆级开户攻略｜Interactive Brokers｜IBKR｜免除 CRS.md>)。
 
-> 🎁 [盈透证券 IBKR：通过推荐链接开户盈透，最高领 1000 美元 IBKR 股票](https://www.interactivebrokers.com/referral/tianyu263)
-
 **BIT 美股**：手里原本就有 USDT、暂无港卡的朋友，可直接用稳定币入金交易美股与期权。开户入金流程看 [BIT 美股开户入金教程](<../02-美股券商/02-BIT 合规美股券商 + USDT 直接入金：大陆用户无门槛从 0 到 1 开户入金教程.md>)。
 
-> 🎁 [BIT 美股券商：注册 BIT，最高可得 375 美元新人福利](https://www.bit.com/zh/us-stock-intro?invite_code=nico)（邀请码：nico）
+> 🎁 [BIT 美股券商：注册 BIT，双旦活动最高可得 335U+ 新人福利（叠加首次电汇补贴）](https://www.bit.com/zh/us-stock-intro?invite_code=nico)（邀请码：nico）
 
 ## 写在最后
 

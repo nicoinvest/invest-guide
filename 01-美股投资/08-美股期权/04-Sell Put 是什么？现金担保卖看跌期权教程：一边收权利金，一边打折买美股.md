@@ -133,7 +133,7 @@
 
 **想用 Sell Put 一边收权利金、一边打折买美股？大陆身份证就能开户**
 
-> 🎁 [复星证券：注册复星证券，入金 1 万港币终身免佣港美股](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
+> 🎁 [复星证券：复星证券 12.4–12.20 限时加码：入金 1 万享港美股/期权终身 0 佣 + 最高领 HK$488 现金券](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
 
 ## 4. 别只看收租爽：Sell Put 的两大真实短板
 
@@ -176,15 +176,13 @@
 
 **复星国际证券**：港资持牌券商，大陆身份证线上可开，App 界面贴近国内券商习惯，期权链展示直观，适合偏好中文界面的新手。开户步骤看 [复星证券开户教程](../02-美股券商/01-复星证券开户教程：大陆用户无门槛开户免佣.md)。
 
-> 🎁 [复星证券：注册复星证券，入金 1 万港币终身免佣港美股](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
+> 🎁 [复星证券：复星证券 12.4–12.20 限时加码：入金 1 万享港美股/期权终身 0 佣 + 最高领 HK$488 现金券](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
 
 **盈透证券（IBKR）**：老牌美国本土券商，覆盖美股、期权与美债，期权费率低，且对达标的闲置美元现金自动按日计息，用来配合现金担保 Sell Put 兼顾双层收益非常顺手。开户流程看 [盈透券商开户攻略](<../02-美股券商/05-盈透券商大陆用户从 0 到 1 线上保姆级开户攻略｜Interactive Brokers｜IBKR｜免除 CRS.md>)。
 
-> 🎁 [盈透证券 IBKR：通过推荐链接开户盈透，最高领 1000 美元 IBKR 股票](https://www.interactivebrokers.com/referral/tianyu263)
-
 **BIT 美股**：手里已有 USDT、暂未办香港银行卡的朋友，可用稳定币直接入金交易美股及美股期权。开户流程看 [BIT 美股开户入金教程](<../02-美股券商/02-BIT 合规美股券商 + USDT 直接入金：大陆用户无门槛从 0 到 1 开户入金教程.md>)。
 
-> 🎁 [BIT 美股券商：注册 BIT，最高可得 375 美元新人福利](https://www.bit.com/zh/us-stock-intro?invite_code=nico)（邀请码：nico）
+> 🎁 [BIT 美股券商：注册 BIT，双旦活动最高可得 335U+ 新人福利（叠加首次电汇补贴）](https://www.bit.com/zh/us-stock-intro?invite_code=nico)（邀请码：nico）
 
 ## 写在最后
 

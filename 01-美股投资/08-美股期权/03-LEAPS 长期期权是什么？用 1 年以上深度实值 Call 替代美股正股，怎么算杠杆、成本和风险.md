@@ -109,7 +109,7 @@ LEAPS 绝不能傻拿到到期日，主要有两层原因。
 
 **想查 1 年以上 LEAPS 深度实值合约报价？优先选费率低的合规券商**
 
-> 🎁 [盈透证券 IBKR：通过推荐链接开户盈透，最高领 1000 美元 IBKR 股票](https://www.interactivebrokers.com/referral/tianyu263)
+> 🎁 [复星证券：复星证券 12.4–12.20 限时加码：入金 1 万享港美股/期权终身 0 佣 + 最高领 HK$488 现金券](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
 
 ## 4. 进阶玩法：穷人版备兑（PMCC）怎么搭
 
@@ -154,15 +154,13 @@ LEAPS 最核心的制度优势，在于同时绕开了另外两种杠杆工具�
 
 **复星国际证券**：港资持牌券商，大陆身份证线上开户，中文期权链界面贴近国内软件，上手直观。开户步骤看 [复星证券开户教程](../02-美股券商/01-复星证券开户教程：大陆用户无门槛开户免佣.md)。
 
-> 🎁 [复星证券：注册复星证券，入金 1 万港币终身免佣港美股](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
+> 🎁 [复星证券：复星证券 12.4–12.20 限时加码：入金 1 万享港美股/期权终身 0 佣 + 最高领 HK$488 现金券](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
 
 **盈透证券（IBKR）**：老牌美国本土券商，期权合约费与换汇点差极低，非常适合同时配置 LEAPS 合约与 SGOV 短期美债的进阶投资者。开户攻略看 [盈透券商开户攻略](<../02-美股券商/05-盈透券商大陆用户从 0 到 1 线上保姆级开户攻略｜Interactive Brokers｜IBKR｜免除 CRS.md>)。
 
-> 🎁 [盈透证券 IBKR：通过推荐链接开户盈透，最高领 1000 美元 IBKR 股票](https://www.interactivebrokers.com/referral/tianyu263)
-
 **BIT 美股**：手里有 USDT、暂时没有港卡的朋友，可用稳定币直接入金交易美股与期权。流程看 [BIT 美股开户入金教程](<../02-美股券商/02-BIT 合规美股券商 + USDT 直接入金：大陆用户无门槛从 0 到 1 开户入金教程.md>)。
 
-> 🎁 [BIT 美股券商：注册 BIT，最高可得 375 美元新人福利](https://www.bit.com/zh/us-stock-intro?invite_code=nico)（邀请码：nico）
+> 🎁 [BIT 美股券商：注册 BIT，双旦活动最高可得 335U+ 新人福利（叠加首次电汇补贴）](https://www.bit.com/zh/us-stock-intro?invite_code=nico)（邀请码：nico）
 
 ## 写在最后
 

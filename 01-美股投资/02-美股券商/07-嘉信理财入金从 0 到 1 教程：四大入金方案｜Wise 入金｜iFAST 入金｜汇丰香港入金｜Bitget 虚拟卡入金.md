@@ -17,7 +17,7 @@
 | 入金方式 | 币种和通道 | 到账时间（实测） | 费用 | 适合谁 |
 | --- | --- | --- | --- | --- |
 | Wise 美元入金 | 美元，美国本地 ACH，绑定后在嘉信发起划转 | 几个小时 | 嘉信不收费，也不用换汇 | 首选，已有 Wise 美元账户的人 |
-| iFAST 英镑入金 | 英镑，英国本地转账到嘉信的花旗伦敦账户 | 1–2 个工作日 | 不收转账费，到账后自动换成美元，有换汇成本 | 已有 iFAST 账户的人 |
+| iFAST 英镑入金 | 英镑，英国本地转账到嘉信的花旗伦敦账户 | 1–2 个工作日 | 不收转账费，到账后自动换成美元，有换汇成本 | 大陆线上可开（[iFAST 专属开户](https://www.ifastgb.com/tellafriend/tianyul9111?campaignId=34&campaignSource=MGM_CAMPAIGN)，码 `QV1C2TT5A5`） |
 | 汇丰香港港币入金 | 港币，香港本地转账到嘉信的花旗香港账户（银行代码 006） | 1–2 个工作日 | 不收转账费，到账后自动换成美元，有换汇成本 | 已有香港银行账户的人 |
 | Bitget 钱包虚拟卡欧元入金 | 欧元，通过卡背后的 Fiat24 银行转账 | 约 1 个工作日 | 不收转账费，到账后自动换成美元，有换汇成本 | 只适合已经开过卡的人，大陆新用户已暂停开卡 |
 
@@ -360,7 +360,7 @@ Wise 入金的速度还是比较快的，大概过了几个小时之后，这笔
 
 ## 6. 入金之后做什么
 
-> 🎁 [复星证券：注册复星证券，入金 1 万港币终身免佣港美股](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
+> 🎁 [复星证券：复星证券 12.4–12.20 限时加码：入金 1 万享港美股/期权终身 0 佣 + 最高领 HK$488 现金券](https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=PWZYR2&langType=zhCn)（邀请码：PWZYR2）
 
 - 还没开户：[嘉信理财开户教程](<./03-嘉信理财证券大陆用户从 0 到 1 线上开户攻略：无需海外地址｜免 CRS.md>)
 - 下单：[嘉信理财 thinkorswim 设置与美股下单](<./08-嘉信理财大陆用户从 0 到 1 入门攻略｜手续费率、thinkorswim 如何设置、美股如何下单.md>)
